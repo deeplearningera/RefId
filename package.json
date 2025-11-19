@@ -1,0 +1,13 @@
+{
+  "name": "validation-api",
+  "version": "1.0.0",
+  "description": "Simple Node.js API for validation testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
